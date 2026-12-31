@@ -4,7 +4,7 @@ A plain static site. No build step and no outside scripts or fonts, so it loads 
 
 - `index.html`: the landing page
 - `hvac-teardown/`: the 3D HVAC system teardown
-- `assets/`: styles, fonts, images and the three.js library
+- `assets/`: styles, fonts, pictures (the sun, palms and clouds are SVG drawings) and the three.js library
 
 ## Preview it
 
