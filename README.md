@@ -25,4 +25,4 @@ Add `#parts`, `#air`, `#dirt`, `#clean` or `#quiz`, for example `hvac-teardown/#
 
 ## Hosting
 
-GitHub Pages, from the root of the published branch. All links are relative, so it works at a subdomain or under `/nadca/`. `.nojekyll` tells Pages to serve the files as they are.
+GitHub Pages at https://nadca.jeffclark.fyi (the `CNAME` file sets the address). Pages publishes from the root of the branch chosen in the repo's Pages settings, so a push there updates the live site. `.nojekyll` tells Pages to serve the files as they are.
