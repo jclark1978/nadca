@@ -1,0 +1,110 @@
+/* Cooper Street brand tokens and the styles for the landing page. */
+@font-face{font-family:Archivo;font-weight:100 900;font-display:swap;src:url(fonts/archivo-latin-wght-normal.woff2) format("woff2")}
+@font-face{font-family:Newsreader;font-weight:200 800;font-display:swap;src:url(fonts/newsreader-latin-wght-normal.woff2) format("woff2")}
+@font-face{font-family:Newsreader;font-style:italic;font-weight:200 800;font-display:swap;src:url(fonts/newsreader-latin-wght-italic.woff2) format("woff2")}
+@font-face{font-family:"DM Mono";font-weight:400;font-display:swap;src:url(fonts/dm-mono-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"DM Mono";font-weight:500;font-display:swap;src:url(fonts/dm-mono-latin-500-normal.woff2) format("woff2")}
+
+:root{
+  color-scheme:light dark;
+  --surface:#f3f4f1;--raised:#fff;--sunken:#e6e8e3;--ink:#141c22;--muted:#4b5a63;
+  --copper:#9e5730;--button:#2c4a55;--on-button:#f3f4f1;--rule:#c3c8c1;--focus:#2c4a55;
+  --band:#2c4a55;--slate:#141c22;--on-band:#f3f4f1;--on-band-soft:#d3dfe2;--copper-light:#d38a5d;
+  --display:Archivo,"Helvetica Neue",Arial,sans-serif;--body:Newsreader,Georgia,serif;--mono:"DM Mono",ui-monospace,Menlo,monospace;
+  --gutter:clamp(20px,5vw,48px);--section:clamp(64px,9vw,112px);
+}
+@media (prefers-color-scheme:dark){:root{
+  --surface:#141c22;--raised:#1c262d;--sunken:#0e1418;--ink:#f3f4f1;--muted:#a9b4ba;
+  --copper:#d38a5d;--button:#8db3bf;--on-button:#141c22;--rule:#2f3b43;--focus:#d38a5d;--slate:#0e1418;
+}}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:24px}
+body{margin:0;background:var(--surface);color:var(--ink);font:400 18px/1.55 var(--body);-webkit-font-smoothing:antialiased}
+::selection{background:var(--copper-light);color:#141c22}
+h1,h2,h3,p,ol,ul,figure{margin:0}
+ol,ul{padding:0;list-style:none}
+h1,h2,h3{font-family:var(--display);text-wrap:balance}
+h1{font-size:clamp(42px,6.2vw,72px);line-height:.98;font-weight:800;letter-spacing:-.035em}
+h2{font-size:clamp(32px,4.2vw,48px);line-height:1.05;font-weight:800;letter-spacing:-.03em}
+h3{font-size:22px;line-height:1.25;font-weight:700;letter-spacing:-.012em}
+p{max-width:62ch;text-wrap:pretty}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration-color:var(--copper);text-decoration-thickness:1px;text-underline-offset:4px;transition:text-decoration-thickness .15s ease-out}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+.wrap{max-width:1216px;margin:auto;padding-inline:var(--gutter)}
+.section{padding-block:var(--section)}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;color:#141c22;padding:12px;z-index:9}
+
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:14px 24px;border-radius:2px;background:var(--button);color:var(--on-button);font:700 17px/1.2 var(--display);text-decoration:none;transition:background .15s ease-out,color .15s ease-out}
+.btn:hover{background:var(--ink);color:var(--surface)}
+.btn svg,.go{flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2}
+
+/* Header and hero share one teal band */
+.hero{background:var(--band);color:var(--on-band);--focus:#f3f4f1;--copper:var(--copper-light);overflow:clip}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:20px}
+.mark{display:inline-grid;white-space:nowrap;text-decoration:none;font:800 21px/.95 var(--display);letter-spacing:-.035em;text-transform:uppercase}
+.mark span{border-top:2px solid var(--copper-light);margin-top:5px;padding-top:4px;font:500 9px/1.2 var(--mono);letter-spacing:.32em}
+.bar nav{display:flex;gap:4px 24px}
+.bar nav a{display:flex;align-items:center;min-height:44px;font:600 16px/1 var(--display)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.18fr);gap:clamp(16px,3vw,48px);align-items:center;padding-block:clamp(16px,3vw,40px) clamp(40px,6vw,80px)}
+.hero p{margin-top:24px;font-size:clamp(19px,1.7vw,22px);line-height:1.45;color:var(--on-band-soft);max-width:44ch}
+.hero .btn{margin-top:32px;background:var(--on-band);color:#141c22}
+.hero .btn:hover{background:#141c22;color:var(--on-band)}
+.model{margin-right:calc(var(--gutter)*-.5)}
+
+/* A tool. Copy one .tool block per tool; see README. */
+.tools{display:grid;gap:clamp(56px,8vw,96px);margin-top:clamp(32px,4vw,48px)}
+.tool{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.shot{display:block;border:1px solid var(--rule);border-radius:4px;overflow:hidden}
+.tool h3{font-size:clamp(26px,2.6vw,34px);line-height:1.1;font-weight:800;letter-spacing:-.025em}
+.tool h3+p{margin-top:14px}
+.views{margin-top:24px;border-bottom:1px solid var(--rule)}
+.views a{display:grid;grid-template-columns:104px minmax(0,1fr) 20px;gap:12px;align-items:center;min-height:48px;padding-block:9px;border-top:1px solid var(--rule);text-decoration:none;line-height:1.35}
+.views b{font:700 17px/1.3 var(--display)}
+.views span{color:var(--muted)}
+.views .go{color:var(--copper);transition:transform .15s ease-out}
+.views a:hover b{text-decoration:underline;text-decoration-color:var(--copper);text-underline-offset:4px}
+.views a:hover .go{transform:translateX(3px)}
+.tool .btn{margin-top:28px}
+.made{margin-top:28px;color:var(--muted);font-style:italic}
+
+/* The three sessions sit on the Route */
+.sessions{background:var(--raised);border-block:1px solid var(--rule)}
+.sub{margin-top:14px;color:var(--muted);font-size:20px}
+.route{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:48px}
+.route li{position:relative;padding:52px clamp(20px,3vw,40px) 0 0}
+.route li::before{content:"";position:absolute;left:0;right:0;top:16px;border-top:3px solid var(--copper)}
+.route li:last-child::before{right:auto;width:42%}
+.route li:last-child::after{content:"";position:absolute;left:calc(42% + 40px);right:0;top:16px;border-top:3px dashed var(--copper);-webkit-mask:linear-gradient(90deg,#000,transparent);mask:linear-gradient(90deg,#000,transparent)}
+.dot{position:absolute;left:0;top:7px;width:21px;height:21px;border:3px solid var(--ink);border-radius:50%;background:var(--raised)}
+.stave{position:absolute;left:42%;top:0;width:36px;height:36px;fill:none;stroke:var(--ink);stroke-width:5;stroke-linecap:round}
+.stave path:last-child{stroke:var(--copper)}
+.route time{display:block;font:500 15px/1.4 var(--mono);color:var(--muted);margin-bottom:10px}
+.route p{margin-top:10px}
+
+.links{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px clamp(24px,5vw,72px)}
+.links li{border-top:1px solid var(--rule);padding-block:20px}
+.links li:last-child{border-bottom:1px solid var(--rule)}
+.links a{font:700 20px/1.3 var(--display);letter-spacing:-.01em}
+.links p{margin-top:4px;color:var(--muted)}
+
+footer{background:var(--slate);color:var(--on-band);--focus:#f3f4f1;padding-block:48px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px 64px;align-items:flex-start;justify-content:space-between}
+footer p{max-width:54ch;font-size:17px;color:var(--on-band-soft)}
+
+@media (max-width:860px){
+  .hero-grid,.tool,.links{grid-template-columns:minmax(0,1fr)}
+  .hero-grid{padding-top:12px}.hero p{margin-top:16px}.hero .btn{margin-top:22px}
+  .model{margin:8px 0 0}
+  .route{grid-template-columns:minmax(0,1fr);margin-top:36px}
+  .route li{padding:0 0 40px 52px}
+  .route li::before,.route li:last-child::before{left:17px;right:auto;width:0;top:4px;bottom:-4px;border:0;border-left:3px solid var(--copper)}
+  .route li:last-child{padding-bottom:0}
+  .route li:last-child::after{left:17px;right:auto;top:40px;bottom:0;border:0;border-left:3px dashed var(--copper);-webkit-mask:linear-gradient(#000,transparent);mask:linear-gradient(#000,transparent)}
+  .route li:last-child::before{display:none}
+  .dot{left:8px;top:1px}.stave{left:0;top:-4px;background:var(--raised)}
+}
+@media (max-width:480px){.mark{font-size:18px}.bar{gap:12px}.bar nav a{font-size:15px}.btn{width:100%;justify-content:center}.bar nav{gap:12px}.views a{grid-template-columns:84px minmax(0,1fr) 20px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{.hero,footer{background:none;color:#000}}
