@@ -2,7 +2,7 @@
 .dusk .bar nav{color:var(--foam)}
 .dusk .sun{position:absolute;left:auto;bottom:auto;transform:none;z-index:-1;right:clamp(-120px,2vw,80px);top:clamp(70px,5vw,60px);width:clamp(300px,36vw,500px)}
 .dusk h1{margin-top:clamp(28px,4vw,56px);color:var(--navy)}
-.lead{margin-top:18px;font-size:clamp(19px,1.8vw,22px);font-weight:500;line-height:1.45;max-width:36ch}
+.lead{margin-top:18px;font-size:clamp(19px,1.8vw,22px);font-weight:500;line-height:1.45;max-width:42ch}
 .dusk{padding-bottom:clamp(40px,5vw,72px)}
 .btn.dark{background:var(--navy);color:var(--foam);margin-top:28px}.btn.dark:hover{background:#26305e}
 .deck{background:linear-gradient(var(--sea) -60%,var(--petrol));color:var(--foam);border-top:clamp(14px,2vw,26px) solid var(--navy);padding-block:clamp(40px,5vw,64px)}
