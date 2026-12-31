@@ -34,7 +34,9 @@
     a.play().catch(e => { if (e.name !== 'AbortError') $('err').hidden = false });
   };
   const state = () => { box.classList.toggle('playing', !a.paused); $('play').setAttribute('aria-label', a.paused ? 'Play' : 'Pause') };
-  a.onplay = a.onpause = state;
+  const film = $('film');                       // only one of the two plays at a time
+  a.onplay = () => { film.pause(); state() }; a.onpause = state;
+  film.onplay = () => a.pause();
   a.ontimeupdate = () => { if (pending !== null) return; draw(a.currentTime); if (Math.abs(a.currentTime - saved) > 4) store.set(saved = a.currentTime) };
   a.onended = () => { store.set(0); saved = 0; state() };
   a.onerror = () => { $('err').hidden = false; state() };
