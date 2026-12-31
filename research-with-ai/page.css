@@ -3,10 +3,10 @@
 .dusk .sun{position:absolute;left:auto;bottom:auto;transform:none;z-index:-1;right:clamp(-120px,2vw,80px);top:clamp(70px,5vw,60px);width:clamp(300px,36vw,500px)}
 .dusk h1{margin-top:clamp(28px,4vw,56px);color:var(--navy)}
 .lead{margin-top:18px;font-size:clamp(19px,1.8vw,22px);font-weight:500;line-height:1.45;max-width:42ch}
-.dusk{padding-bottom:clamp(40px,5vw,72px)}
-.btn.dark{background:var(--navy);color:var(--foam);margin-top:28px}.btn.dark:hover{background:#26305e}
+.dusk{padding-bottom:clamp(40px,5vw,72px);border-bottom:clamp(14px,2vw,26px) solid var(--navy)}
 .deck{background:linear-gradient(var(--sea) -60%,var(--petrol));color:var(--foam);border-top:clamp(14px,2vw,26px) solid var(--navy);padding-block:clamp(40px,5vw,64px)}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px clamp(24px,3.5vw,48px);margin-top:24px}
+.deck .btn{margin-top:36px}
 .steps h3{color:var(--gold)}.steps p{margin-top:4px}
 .example{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:24px clamp(24px,4vw,56px);align-items:start;margin-top:clamp(32px,4vw,48px);scroll-margin-top:24px}
 .example+.example{margin-top:clamp(56px,7vw,88px)}
@@ -35,8 +35,10 @@
 .extra>*:hover{background:#364279}
 .err{grid-column:1/-1;color:var(--sand)}
 .note{margin-top:clamp(48px,6vw,72px);padding:22px 26px;background:var(--sand);border-radius:12px}.note p{margin-top:4px;max-width:72ch}
-.sources{border-top:1px solid var(--rule)}
-.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(24px,3.5vw,48px);margin-top:28px}
+.from{grid-column:1/-1;border-block:1px solid var(--rule)}
+.from summary{min-height:48px;padding-block:12px;font-weight:600;cursor:pointer}
+.from summary::marker{color:var(--rust)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(24px,3.5vw,48px);margin-block:12px 28px}
 .cols li{border-top:1px solid var(--rule);padding-block:14px}.cols ul{margin-top:14px}
 .cols a{font-weight:600;display:inline-block;line-height:1.35}
 .cols p{color:var(--muted);font-size:16px;margin-top:3px}
