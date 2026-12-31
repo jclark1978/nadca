@@ -1,0 +1,37 @@
+.dusk{position:relative;isolation:isolate;overflow:clip;background:linear-gradient(#ed7123 20%,#f58d3d 65%,#fbb467);--focus:#0d1439;padding-bottom:clamp(110px,12vw,150px)}
+.dusk .bar nav{color:var(--foam)}
+.dusk .sun{position:absolute;left:auto;bottom:auto;transform:none;z-index:-1;right:clamp(-120px,2vw,80px);top:clamp(70px,5vw,60px);width:clamp(300px,36vw,500px)}
+.dusk h1{max-width:9.5em;margin-top:clamp(28px,4vw,56px);color:var(--navy)}
+.lead{margin-top:18px;font-size:clamp(19px,1.8vw,22px);font-weight:500;line-height:1.45;max-width:36ch}
+/* The player rides the horizon: half in the sky, half in the sea */
+.deck{position:relative;background:linear-gradient(var(--sea),var(--petrol));border-top:clamp(14px,2vw,26px) solid var(--navy);padding-bottom:clamp(36px,5vw,64px)}
+.player{position:relative;margin-top:-86px;background:var(--navy);color:var(--foam);border-radius:12px;padding:clamp(20px,3vw,36px);--focus:var(--gold);box-shadow:0 22px 44px -20px #051c24}
+.player audio{width:100%}
+.ui{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px clamp(18px,3vw,36px);align-items:center}.ui[hidden]{display:none}
+.player button{font:600 16px/1 var(--body);color:inherit;cursor:pointer;border:0}
+.play{width:clamp(72px,9vw,104px);aspect-ratio:1;border-radius:50%;background:var(--gold);display:grid;place-items:center;transition:background .15s ease-out}
+.play:hover{background:var(--foam)}.play svg{width:46%;fill:var(--navy)}
+.i-pause,.playing .i-play{display:none}.playing .i-pause{display:block}
+.wave{position:relative;height:clamp(64px,9vw,104px)}
+.wave svg{position:absolute;inset:0;width:100%;height:100%;fill:#8595b8}
+.done{position:absolute;inset:0;clip-path:inset(0 100% 0 0)}.done svg{fill:var(--gold)}
+.wave input{position:absolute;inset:0;width:100%;height:100%;margin:0;appearance:none;-webkit-appearance:none;background:none;cursor:pointer}
+.wave input::-webkit-slider-runnable-track{height:100%}
+.wave input::-webkit-slider-thumb{-webkit-appearance:none;width:4px;height:100%;border-radius:2px;background:var(--foam)}
+.wave input::-moz-range-thumb{width:4px;height:100%;border:0;border-radius:2px;background:var(--foam)}
+.clock{display:flex;justify-content:space-between;margin-top:8px;font-weight:500;font-variant-numeric:tabular-nums}
+.extra{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px}
+.extra>*{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:4px;background:#26305e;font:600 16px/1 var(--body);text-decoration:none}
+.extra>*:hover{background:#364279}
+.err{grid-column:1/-1;color:var(--sand)}
+.made-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px clamp(24px,5vw,72px)}
+.made-grid p+p{margin-top:14px}
+blockquote{margin:22px 0;font:400 clamp(24px,2.8vw,34px)/1.3 var(--script);color:var(--rust);max-width:24em;text-wrap:balance}
+.note{padding:14px 18px;background:var(--sand);border-radius:8px}
+.sources{border-top:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(24px,3.5vw,48px);margin-top:28px}
+.cols li{border-top:1px solid var(--rule);padding-block:14px}.cols ul{margin-top:14px}
+.cols a{font-weight:600;display:inline-block;line-height:1.35}
+.cols p{color:var(--muted);font-size:16px;margin-top:3px}
+@media(max-width:860px){.made-grid,.cols{grid-template-columns:minmax(0,1fr)}.dusk .sun{right:-110px;opacity:.55}}
+@media(max-width:480px){.ui{grid-template-columns:minmax(0,1fr)}.play{justify-self:center;width:88px}.extra{display:grid;grid-template-columns:1fr 1fr}.extra>*{justify-content:center;padding:0 8px}}
