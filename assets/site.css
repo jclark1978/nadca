@@ -51,9 +51,9 @@ a{color:inherit;text-decoration-color:var(--orange);text-decoration-thickness:2p
 .btn:hover{background:var(--foam)}
 .shore{display:block;width:100%;height:clamp(56px,9vw,130px);margin-bottom:-1px}
 
-/* ---------- A tool. Copy one .tool block per tool; see README. ---------- */
+/* ---------- One example. Copy a .tool block to add another; see README. ---------- */
 .tools{display:grid;gap:clamp(56px,8vw,96px);margin-top:clamp(24px,3vw,36px)}
-#tools{padding-top:clamp(28px,4vw,48px);margin-top:-2px;position:relative;background:var(--foam)}
+#learn{padding-top:clamp(28px,4vw,48px);margin-top:-2px;position:relative;background:var(--foam)}
 .tool{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
 .shot{display:block;border-radius:8px;overflow:hidden;box-shadow:0 14px 34px -14px #0d143988}
 .tool h3{font-size:clamp(26px,2.6vw,32px);line-height:1.15}
@@ -64,12 +64,11 @@ a{color:inherit;text-decoration-color:var(--orange);text-decoration-thickness:2p
 .views .go{color:var(--rust);transition:transform .15s ease-out}
 .views a:hover b{text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:2px;text-underline-offset:4px}
 .views a:hover .go{transform:translateX(4px)}
-.made{margin-top:22px;color:var(--muted)}
 
 /* ---------- Sessions: petrol water with airflow lines ---------- */
 .sessions{position:relative;background:var(--petrol);color:var(--foam);--focus:var(--foam);overflow:clip;isolation:isolate}
 .flow{position:absolute;inset:0;width:100%;height:100%;z-index:-1;fill:none;stroke:#8fc0cc;stroke-width:9;opacity:.16}
-.sub{margin-top:10px;font-size:20px}
+.sub{margin-top:12px;font-size:20px}
 .times{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3.5vw,48px);margin-top:40px}
 .times time{display:block;font:400 32px/1.1 var(--poster);letter-spacing:.02em;color:var(--gold);margin-bottom:12px}
 .times p{margin-top:8px;color:#d6e6e8}
